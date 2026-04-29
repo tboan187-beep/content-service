@@ -1,0 +1,7 @@
+{
+  "name": "content-service",
+  "version": "1.0.0",
+  "description": "Edge content delivery handler",
+  "private": true,
+  "license": "Apache-2.0"
+}
